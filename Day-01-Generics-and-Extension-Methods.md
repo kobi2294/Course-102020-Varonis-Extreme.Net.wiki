@@ -31,5 +31,10 @@
     - `HashSet<T>` - Very fast access, modifications, and find, but do not support order (no notion of index).
     - We have also discussed `SortedSet`, `SortedList`, `SortedDictionary`, `Stack` and `Queue` briefly
 
+### Extension Methods
+### Extension Methods
+* We created a static class and a static method inside it
+* We have seen how to add a new invokation syntax by adding the keyword `this` to the first parameter of the method
+* By using extension methods, we saw that we can create `Fluent APIs` which are much more readable
 
 
