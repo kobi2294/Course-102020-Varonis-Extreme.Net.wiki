@@ -42,11 +42,11 @@
     - In rxJs there is also a [`switchMap`(https://rxjs-dev.firebaseapp.com/api/operators/switchMap)] operator, that combines `map` and `switch` together. 
     - Once we changed `SelectMany` into `.Select.Switch` we saw that results for outdated searches were ignored
 * We noticed that when the user types a search word, we start a new search for every substring along the way. We preferred to only start a search once the user have stopped typing for awhile.
-    - We saw that `[Throttle (**debounceTime** in rxjs)](https://rxjs-dev.firebaseapp.com/api/operators/debounceTime)` is an operator that filters out events that occur too frequently. You may decide a minimum time of idle before the next event is emitted.
+    - We saw that [`Throttle` (**debounceTime** in rxjs)](https://rxjs-dev.firebaseapp.com/api/operators/debounceTime) is an operator that filters out events that occur too frequently. You may decide a minimum time of idle before the next event is emitted.
 
 ### Merging observables
 * We wanted to implement the progress indicator, so that when a search is in progress, it will show animation
-* We saw that the `[Merge (**merge** in rxjs)](https://rxjs-dev.firebaseapp.com/api/index/function/merge)` is operator that collects events from several observables into a single observable.
+* We saw that the [`Merge` (**merge** in rxjs)](https://rxjs-dev.firebaseapp.com/api/index/function/merge) is operator that collects events from several observables into a single observable.
 * We used it along with `Select` and `DistinctUntilChanged` to create a single observable that controls the progress bar
 
 ### To Be Concluded!
