@@ -46,4 +46,10 @@
 * We saw the `WithLatestFrom` Operator which is like `CombineLatest` but not symmetrical, so it only yields events when the first observable yields them.
 
 ## Stock Market Example
-* 
+* We have created an example to using Rx, where we get a stream of "stock market values" for a collection of stocks and we need to notify when one stock starts to change drastically
+* We have converted the initial notifications (of collection of stocks) to notifications of single stock value using `SelectMany`
+* We have grouped notifications of the same stocks using `GroupBy`
+* We then filtered each "stock observable" using `DistinctUntilChanged` so that we only see notification when each stock actually changes
+* We used `Buffer` to accumulate each notification with the previous notification of the same stock and then filtered out notifications where the change was not large enough
+
+
